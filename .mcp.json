@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "vision-analyzer": {
+      "command": "python",
+      "args": ["-m", "vision_mcp"]
+    }
+  }
+}

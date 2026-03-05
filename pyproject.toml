@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "gemini-vision-mcp"
+version = "0.1.0"
+description = "Gemini-powered image/video analysis MCP server (47 categories, bilingual output)"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp[cli]>=1.0.0",
+    "google-genai>=1.0.0",
+    "pydantic>=2.0.0",
+    "opencv-python>=4.0.0",
+    "Pillow>=10.0.0",
+    "pyyaml>=6.0",
+    "python-dotenv>=1.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["vision_mcp*"]
